@@ -1,0 +1,30 @@
+{
+  "scenario_id": "api_unavailable",
+  "description": "Синтетический сценарий: моделирование недоступности внешних медицинских API (DailyMed и NCBI PubMed).",
+  "simulation_mode": "api_unavailable",
+  "patient": {
+    "age": 62,
+    "sex": "male",
+    "chronic_conditions": ["Ишемическая болезнь сердца", "Состояние после стентирования коронарных артерий"],
+    "allergies": [],
+    "risk_factors": ["Риск тромбоза стента"]
+  },
+  "current_medications": [
+    {
+      "name": "Clopidogrel",
+      "dosage": "75 mg",
+      "frequency": "1 раз в сутки",
+      "route": "перорально",
+      "period": "3 месяца"
+    }
+  ],
+  "planned_medications": [
+    {
+      "name": "Omeprazole",
+      "dosage": "20 mg",
+      "frequency": "1 раз в сутки",
+      "route": "перорально",
+      "period": "1 месяц"
+    }
+  ]
+}

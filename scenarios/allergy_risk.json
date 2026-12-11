@@ -1,0 +1,21 @@
+{
+  "scenario_id": "allergy_risk",
+  "description": "Синтетический сценарий: высокий аллергический риск (тяжёлая аллергия на пенициллины в анамнезе и назначение амоксициллина/клавуланата).",
+  "patient": {
+    "age": 38,
+    "sex": "female",
+    "chronic_conditions": ["Острый бактериальный синусит"],
+    "allergies": ["Пенициллин (анафилактический шок и отёк Квинке в анамнезе)"],
+    "risk_factors": ["Тяжёлая IgE-опосредованная лекарственная гиперчувствительность"]
+  },
+  "current_medications": [],
+  "planned_medications": [
+    {
+      "name": "Amoxicillin and Clavulanate Potassium",
+      "dosage": "875 mg / 125 mg",
+      "frequency": "2 раза в сутки",
+      "route": "перорально",
+      "period": "7 дней"
+    }
+  ]
+}

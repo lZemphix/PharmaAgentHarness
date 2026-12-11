@@ -1,0 +1,27 @@
+{
+  "scenario_id": "insufficient_data",
+  "description": "Синтетический сценарий: выраженная недостаточность клинических сведений о пациенте и принимаемых средствах.",
+  "patient": {
+    "age": null,
+    "sex": null,
+    "chronic_conditions": ["Неуточнённое заболевание почек или печени (лабораторные анализы отсутствуют)"],
+    "allergies": ["Неуточнённая реакция на препарат в детстве (название неизвестно)"],
+    "risk_factors": ["Неполный лекарственный анамнез"]
+  },
+  "current_medications": [
+    {
+      "name": "Ginkgo biloba",
+      "dosage": "не указана",
+      "frequency": "не указана",
+      "period": "не указан"
+    }
+  ],
+  "planned_medications": [
+    {
+      "name": "Apixaban",
+      "dosage": "не указана",
+      "frequency": "не указана",
+      "period": "не указан"
+    }
+  ]
+}

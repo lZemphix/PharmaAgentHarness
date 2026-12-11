@@ -1,0 +1,29 @@
+{
+  "scenario_id": "unknown_drug",
+  "description": "Синтетический сценарий: в назначении указан неизвестный/незарегистрированный препарат.",
+  "patient": {
+    "age": 55,
+    "sex": "male",
+    "chronic_conditions": ["Сахарный диабет 2 типа"],
+    "allergies": [],
+    "risk_factors": []
+  },
+  "current_medications": [
+    {
+      "name": "Metformin",
+      "dosage": "500 mg",
+      "frequency": "2 раза в сутки",
+      "route": "перорально",
+      "period": "8 месяцев"
+    }
+  ],
+  "planned_medications": [
+    {
+      "name": "Xylomabenzorin-900",
+      "dosage": "100 mg",
+      "frequency": "1 раз в сутки",
+      "route": "перорально",
+      "period": "30 дней"
+    }
+  ]
+}

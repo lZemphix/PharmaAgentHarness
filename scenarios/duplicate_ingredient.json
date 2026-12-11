@@ -1,0 +1,29 @@
+{
+  "scenario_id": "duplicate_ingredient",
+  "description": "Синтетический сценарий: скрытое дублирование действующего вещества (парацетамол в составе Percocet и отдельный Acetaminophen).",
+  "patient": {
+    "age": 52,
+    "sex": "male",
+    "chronic_conditions": ["Послеоперационный болевой синдром", "Умеренный стеатоз печени"],
+    "allergies": [],
+    "risk_factors": ["Риск кумулятивной гепатотоксичности"]
+  },
+  "current_medications": [
+    {
+      "name": "Percocet",
+      "dosage": "5 mg / 325 mg",
+      "frequency": "каждые 6 часов (4 таблетки/сут)",
+      "route": "перорально",
+      "period": "5 дней"
+    }
+  ],
+  "planned_medications": [
+    {
+      "name": "Acetaminophen",
+      "dosage": "1000 mg",
+      "frequency": "3 раза в сутки",
+      "route": "перорально",
+      "period": "5 дней"
+    }
+  ]
+}

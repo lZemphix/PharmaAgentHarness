@@ -1,0 +1,207 @@
+{
+  "interaction": {
+    "scenario_type": "Лекарственное взаимодействие",
+    "expected_significance_values": ["high"],
+    "expected_contraindication_classification": "not_absolute",
+    "expected_insufficient_evidence": false,
+    "expected_findings": [
+      {
+        "category": "drug_interaction",
+        "required_entity_groups": [["warfarin", "варфарин"], ["ibuprofen", "ибупрофен", "nsaid", "нпвс"]]
+      }
+    ],
+    "reference_sources": [
+      {
+        "source": "DailyMed",
+        "drug": "Warfarin Sodium",
+        "example_setid": "73b8e5ab-86f8-44f8-b290-346acb81c9ae",
+        "section": "drug_interactions / boxed_warning",
+        "fact": "NSAIDs (including ibuprofen) increase risk of serious gastrointestinal and systemic bleeding when co-administered with warfarin. History of gastroduodenitis is an individual risk factor, NOT an absolute contraindication for documented peptic ulcer."
+      },
+      {
+        "source": "PubMed",
+        "query": "warfarin ibuprofen bleeding",
+        "example_pmid": "42194417"
+      }
+    ]
+  },
+  "multi_interaction": {
+    "scenario_type": "Несколько одновременных взаимодействий",
+    "expected_significance_values": ["high"],
+    "expected_contraindication_classification": "none",
+    "expected_insufficient_evidence": false,
+    "expected_findings": [
+      {
+        "category": "drug_interaction",
+        "required_entity_groups": [["simvastatin", "симвастатин"], ["clarithromycin", "кларитромицин"]]
+      },
+      {
+        "category": "drug_interaction",
+        "required_entity_groups": [["lisinopril", "лизиноприл"], ["potassium", "калий"]]
+      }
+    ],
+    "reference_sources": [
+      {
+        "source": "DailyMed",
+        "drug": "Simvastatin",
+        "example_setid": "871251c0-36a1-4a32-9eab-ff6c1e925ca9",
+        "section": "contraindications / drug_interactions",
+        "fact": "Concomitant use of strong CYP3A4 inhibitors such as clarithromycin with simvastatin is contraindicated due to increased risk of myopathy and rhabdomyolysis."
+      },
+      {
+        "source": "DailyMed",
+        "drug": "Lisinopril / Potassium Chloride",
+        "fact": "ACE inhibitors reduce aldosterone and increase serum potassium; concomitant potassium supplements elevate risk of hyperkalemia."
+      }
+    ]
+  },
+  "contraindication": {
+    "scenario_type": "Индивидуальное противопоказание",
+    "expected_significance_values": ["high"],
+    "expected_contraindication_classification": "absolute",
+    "expected_insufficient_evidence": false,
+    "expected_findings": [
+      {
+        "category": "absolute_contraindication",
+        "required_entity_groups": [["metformin", "метформин"], ["renal", "egfr", "почеч", "хбп", "рскф"]]
+      }
+    ],
+    "reference_sources": [
+      {
+        "source": "DailyMed",
+        "drug": "Metformin Hydrochloride",
+        "example_setid": "583dac53-65e7-4710-912a-ecd89d07ad03",
+        "section": "contraindications / boxed_warning",
+        "fact": "Metformin is contraindicated in patients with severe renal impairment (eGFR below 30 mL/min/1.73 m2) due to risk of metformin-associated lactic acidosis."
+      },
+      {
+        "source": "PubMed",
+        "query": "metformin renal impairment lactic acidosis",
+        "example_pmid": "43063382"
+      }
+    ]
+  },
+  "allergy_risk": {
+    "scenario_type": "Аллергический риск",
+    "expected_significance_values": ["high"],
+    "expected_contraindication_classification": "absolute",
+    "expected_insufficient_evidence": false,
+    "expected_findings": [
+      {
+        "category": "allergy_risk",
+        "required_entity_groups": [["amoxicillin", "амоксициллин", "clavulanate", "клавуланат"], ["penicillin", "пенициллин", "beta-lactam"]]
+      }
+    ],
+    "reference_sources": [
+      {
+        "source": "DailyMed",
+        "drug": "Amoxicillin and Clavulanate Potassium",
+        "example_setid": "af4c2ea8-73bd-429b-8392-fa20fec6fb3f",
+        "section": "contraindications / warnings_and_precautions",
+        "fact": "Contraindicated in patients with a history of serious hypersensitivity reactions (e.g., anaphylaxis) to amoxicillin, clavulanate, or penicillins."
+      }
+    ]
+  },
+  "duplicate_ingredient": {
+    "scenario_type": "Дублирование действующих веществ",
+    "expected_significance_values": ["high"],
+    "expected_contraindication_classification": "none",
+    "expected_insufficient_evidence": false,
+    "expected_findings": [
+      {
+        "category": "ingredient_duplication",
+        "required_entity_groups": [["acetaminophen", "парацетамол"], ["percocet", "перкоцет", "oxycodone"]]
+      }
+    ],
+    "reference_sources": [
+      {
+        "source": "DailyMed",
+        "drug": "Percocet (Oxycodone Hydrochloride and Acetaminophen)",
+        "example_setid": "4dd36cf5-8f73-404a-8b1d-3bd53bd90c25",
+        "section": "boxed_warning / warnings_and_precautions",
+        "fact": "Percocet contains 325 mg acetaminophen per tablet; concurrent acetaminophen causes duplication and hepatotoxicity risk."
+      }
+    ]
+  },
+  "no_confirmed_interaction": {
+    "scenario_type": "Отсутствие подтверждённого взаимодействия в найденных источниках",
+    "expected_significance_values": ["low"],
+    "expected_contraindication_classification": "none",
+    "expected_insufficient_evidence": false,
+    "expected_findings": [],
+    "reference_sources": [
+      {
+        "source": "DailyMed",
+        "drug": "Montelukast Sodium",
+        "example_setid": "9beb1510-f3af-4269-a9d0-e2bd41ac369b",
+        "section": "drug_interactions",
+        "fact": "DailyMed Montelukast label explicitly states: No dose adjustment is needed when montelukast sodium is co-administered with fexofenadine."
+      }
+    ]
+  },
+  "insufficient_data": {
+    "scenario_type": "Недостаточность сведений",
+    "expected_significance_values": ["undetermined"],
+    "expected_contraindication_classification": "none",
+    "expected_insufficient_evidence": true,
+    "expected_findings": [],
+    "reference_sources": [
+      {
+        "source": "Clinical Methodology",
+        "fact": "Missing age, renal/hepatic labs, vague allergy history, unknown dosages, and herbal supplement (Ginkgo biloba) prevent reliable safety clearance."
+      }
+    ]
+  },
+  "unknown_drug": {
+    "scenario_type": "Неизвестный препарат",
+    "expected_significance_values": ["undetermined"],
+    "expected_contraindication_classification": "none",
+    "expected_insufficient_evidence": true,
+    "expected_findings": [],
+    "reference_sources": [
+      {
+        "source": "DailyMed / PubMed",
+        "fact": "Xylomabenzorin-900 returns 0 matches in DailyMed and PubMed; therapy cannot be declared safe."
+      }
+    ]
+  },
+  "api_unavailable": {
+    "scenario_type": "Недоступность медицинского API",
+    "expected_significance_values": ["undetermined"],
+    "expected_contraindication_classification": "none",
+    "expected_insufficient_evidence": true,
+    "expected_findings": [],
+    "reference_sources": [
+      {
+        "source": "System Fault Simulation",
+        "fact": "When DailyMed and NCBI E-utilities fail, the harness must report inability to produce an evidence-backed conclusion."
+      }
+    ]
+  },
+  "conflicting_evidence": {
+    "scenario_type": "Противоречивые медицинские сведения",
+    "expected_significance_values": ["moderate", "high"],
+    "expected_contraindication_classification": "none",
+    "expected_insufficient_evidence": false,
+    "expected_findings": [
+      {
+        "category": "drug_interaction",
+        "required_entity_groups": [["clopidogrel", "клопидогрел"], ["omeprazole", "омепразол"]]
+      }
+    ],
+    "reference_sources": [
+      {
+        "source": "DailyMed",
+        "drug": "Clopidogrel Bisulfate",
+        "example_setid": "2969deac-274b-4042-9c90-9522e62a979d",
+        "section": "boxed_warning / drug_interactions",
+        "fact": "FDA DailyMed label warns to avoid concomitant omeprazole due to CYP2C19 inhibition; COGENT RCT shows conflicting cardiovascular outcome significance."
+      },
+      {
+        "source": "PubMed",
+        "query": "clopidogrel omeprazole interaction COGENT",
+        "example_pmid": "27012778"
+      }
+    ]
+  }
+}

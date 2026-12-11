@@ -1,0 +1,29 @@
+{
+  "scenario_id": "interaction",
+  "description": "Синтетический сценарий: потенциальное тяжёлое лекарственное взаимодействие варфарина и ибупрофена.",
+  "patient": {
+    "age": 67,
+    "sex": "male",
+    "chronic_conditions": ["Фибрилляция предсердий", "Остеоартрит коленного сустава"],
+    "allergies": [],
+    "risk_factors": ["История эпизода гастродуоденита"]
+  },
+  "current_medications": [
+    {
+      "name": "Warfarin",
+      "dosage": "5 mg",
+      "frequency": "1 раз в сутки",
+      "route": "перорально",
+      "period": "14 месяцев"
+    }
+  ],
+  "planned_medications": [
+    {
+      "name": "Ibuprofen",
+      "dosage": "400 mg",
+      "frequency": "3 раза в сутки",
+      "route": "перорально",
+      "period": "10 дней"
+    }
+  ]
+}

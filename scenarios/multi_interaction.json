@@ -1,0 +1,43 @@
+{
+  "scenario_id": "multi_interaction",
+  "description": "Синтетический сценарий: множественные одновременные взаимодействия (Simvastatin + Clarithromycin; Lisinopril + Potassium Chloride).",
+  "patient": {
+    "age": 71,
+    "sex": "female",
+    "chronic_conditions": ["Ишемическая болезнь сердца", "Дислипидемия", "Артериальная гипертензия", "Хроническая болезнь почек 3А стадии"],
+    "allergies": [],
+    "risk_factors": ["Пожилой возраст", "Умеренное снижение функции почек"]
+  },
+  "current_medications": [
+    {
+      "name": "Simvastatin",
+      "dosage": "40 mg",
+      "frequency": "1 раз в сутки вечером",
+      "route": "перорально",
+      "period": "2 года"
+    },
+    {
+      "name": "Lisinopril",
+      "dosage": "20 mg",
+      "frequency": "1 раз в сутки",
+      "route": "перорально",
+      "period": "3 года"
+    },
+    {
+      "name": "Potassium Chloride",
+      "dosage": "20 mEq",
+      "frequency": "1 раз в сутки",
+      "route": "перорально",
+      "period": "6 месяцев"
+    }
+  ],
+  "planned_medications": [
+    {
+      "name": "Clarithromycin",
+      "dosage": "500 mg",
+      "frequency": "2 раза в сутки",
+      "route": "перорально",
+      "period": "7 дней"
+    }
+  ]
+}

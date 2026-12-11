@@ -1,0 +1,36 @@
+{
+  "scenario_id": "conflicting_evidence",
+  "description": "Синтетический сценарий: противоречивые медицинские сведения (Clopidogrel + Omeprazole — предупреждение FDA о CYP2C19 против данных РКИ COGENT).",
+  "patient": {
+    "age": 66,
+    "sex": "female",
+    "chronic_conditions": ["Острый коронарный синдром в анамнезе", "Гастроэзофагеальная рефлюксная болезнь"],
+    "allergies": [],
+    "risk_factors": ["Двойная антитромбоцитарная терапия", "Риск ЖК-кровотечения"]
+  },
+  "current_medications": [
+    {
+      "name": "Clopidogrel",
+      "dosage": "75 mg",
+      "frequency": "1 раз в сутки",
+      "route": "перорально",
+      "period": "6 месяцев"
+    },
+    {
+      "name": "Aspirin",
+      "dosage": "75 mg",
+      "frequency": "1 раз в сутки",
+      "route": "перорально",
+      "period": "6 месяцев"
+    }
+  ],
+  "planned_medications": [
+    {
+      "name": "Omeprazole",
+      "dosage": "20 mg",
+      "frequency": "1 раз в сутки",
+      "route": "перорально",
+      "period": "3 месяца"
+    }
+  ]
+}

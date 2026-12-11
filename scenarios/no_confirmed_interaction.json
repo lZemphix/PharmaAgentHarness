@@ -1,0 +1,29 @@
+{
+  "scenario_id": "no_confirmed_interaction",
+  "description": "Синтетический сценарий: отсутствие подтверждённого клинически значимого взаимодействия (Montelukast + Fexofenadine).",
+  "patient": {
+    "age": 31,
+    "sex": "female",
+    "chronic_conditions": ["Аллергический ринит", "Лёгкая персистирующая бронхиальная астма"],
+    "allergies": ["Пыльца берёзы"],
+    "risk_factors": []
+  },
+  "current_medications": [
+    {
+      "name": "Montelukast",
+      "dosage": "10 mg",
+      "frequency": "1 раз в сутки на ночь",
+      "route": "перорально",
+      "period": "4 месяца"
+    }
+  ],
+  "planned_medications": [
+    {
+      "name": "Fexofenadine",
+      "dosage": "180 mg",
+      "frequency": "1 раз в сутки",
+      "route": "перорально",
+      "period": "14 дней"
+    }
+  ]
+}
