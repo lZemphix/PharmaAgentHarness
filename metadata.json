@@ -1,0 +1,6 @@
+{
+  "name": "Pharma Agentic Harness",
+  "description": "Experimental Python agentic harness for medication therapy analysis with local OpenAI-compatible LLMs (Qwen3-4B via llama-server), DailyMed, and NCBI PubMed E-utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

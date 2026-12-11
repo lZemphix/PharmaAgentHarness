@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pharma-agent"
+version = "2.1.0"
+description = "Experimental multi-stage agentic CDSS harness v2.1 for medication therapy analysis using local OpenAI-compatible LLMs (MedGemma 2 E4B, Qwen via llama.cpp), DailyMed, and PubMed."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28.1",
+    "openai>=1.68.2",
+    "pydantic>=2.10.6",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.5",
+]
+
+[project.scripts]
+pharma-agent = "pharma_agent.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pharma_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-v"
